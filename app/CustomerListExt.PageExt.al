@@ -6,6 +6,6 @@ pageextension 50101 CustomerListExt extends "Customer List"
 {
     trigger OnOpenPage();
     begin
-        Message('Welcome!, it''s Chanrith Testing branch');
+        Message('Welcome!');
     end;
 }
