@@ -5,9 +5,7 @@
 pageextension 50101 CustomerListExt extends "Customer List"
 {
     trigger OnOpenPage();
-    var
-        HelloBase: Codeunit HelloBase;
     begin
-        Message('Hello!, it''s Dara');
+        Message('Welcome!, it''s Chanrith Testing branch');
     end;
 }
