@@ -8,6 +8,6 @@ pageextension 50101 CustomerListExt extends "Customer List"
     var
         HelloBase: Codeunit HelloBase;
     begin
-        Message('Hello!');
+        Message('Hello!, it''s Chanrith');
     end;
 }
