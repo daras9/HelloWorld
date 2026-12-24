@@ -6,6 +6,6 @@ pageextension 50101 CustomerListExt extends "Customer List"
 {
     trigger OnOpenPage();
     begin
-        Message('Welcome to cambodia.');
+        Message('Welcome to cambodia. bitch ');
     end;
 }
