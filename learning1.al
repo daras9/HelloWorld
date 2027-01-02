@@ -12,6 +12,7 @@ tableextension 50101 "customer active" extends Customer
     {
         field(300; Active; Boolean) { InitValue = true; }
         // Add changes to table fields here
+        field(301; "last date active"; Date) { }
     }
 
 
