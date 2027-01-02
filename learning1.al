@@ -6,3 +6,13 @@ tableextension 50100 MyExtension extends Item
         // Add changes to table fields here
     }
 }
+tableextension 50101 "customer active" extends Customer
+{
+    fields
+    {
+        field(300; Active; Boolean) { InitValue = false; }
+        // Add changes to table fields here
+    }
+
+
+}
