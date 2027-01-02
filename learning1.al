@@ -10,7 +10,7 @@ tableextension 50101 "customer active" extends Customer
 {
     fields
     {
-        field(300; Active; Boolean) { InitValue = false; }
+        field(300; Active; Boolean) { InitValue = true; }
         // Add changes to table fields here
     }
 
